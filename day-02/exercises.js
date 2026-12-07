@@ -49,9 +49,9 @@
     console.log(a > b); // greater than
     console.log(a >= b); // greater than equal
     console.log(a <= b); // less than equal
-    console.log(a == b); // loose eauality
+    console.log(a == b); // loose equality
     console.log(a === b); // strict equality
-    console.log(a != b); // loose not equal too // == allows type conversion when necessary, but it does not mean two different numbers are equal.
+    console.log(a != b); // loose not equal // == allows type conversion when necessary, but it does not mean two different numbers are equal.
 
     console.log(a !== b); // strict not equal too
 
@@ -76,10 +76,10 @@
 {
     console.log("------ Type Conversion ------");
     // const typeConversion = "100" 
-    console.log(Number("100"));
-    console.log(Number("25.5"));
-    console.log(Number(true));
-    console.log(Number(false));
+    console.log(Number("100"), typeof Number("100"));
+    console.log(Number("25.5"), typeof Number("25.5"));
+    console.log(Number(true), typeof Number(true));
+    console.log(Number(false), typeof Number(false));
 }
 
 // LEVEL 2 - INTERMEDIATE
@@ -90,8 +90,8 @@
     console.log("10" + 20); // 1020
     console.log("10" - 5); // 5
     console.log("10" * 2); // 20
-    console.log(10 + "20" + 30); 102030
-    console.log(10 + 20 + "30"); 3030
+    console.log(10 + "20" + 30); //  102030
+    console.log(10 + 20 + "30"); // 3030
 }
 
 // Exercise 7 - Logical Operators
@@ -158,6 +158,22 @@
         console.log("Check your or  Username or Password!")
     }
 }
+
+// Updated Version:
+if (
+    username !== "" &&
+    password !== "" &&
+    isAccountActive === true
+) {
+    console.log("Welcome", username);
+} else {
+    console.log("Login failed");
+}
+
+
+
+
+
 
 // Exercise 11 - Predict the Output
 // First predict result, a and b. Then run the code to verify.
