@@ -21,6 +21,13 @@
 //
 // TODO: Write your solution in a function and test all four examples.
 
+const leapYear = 2000;
+
+if (leapYear % 400 === 0 && leapYear % 4 === 0) {
+    console.log(leapYear, "-> Leap year");
+} else {
+    console.log(leapYear, "-> Not a Leap year");
+}
 
 // Problem 2 – Divisible by Both 5 and 11
 //
@@ -34,3 +41,7 @@
 // Hint: Use %, ===, and &&.
 //
 // TODO: Write your solution in a function and test all three examples.
+const checkNum = 55;
+
+let result = checkNum % 5 === 0 && checkNum % 11 === 0 ? "it is divisible by both 5 and 11" : "it is not  divisible by both 5 and 11"
+console.log(result);
