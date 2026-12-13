@@ -19,6 +19,56 @@
 // Suggested starting values:
 
 const studentName = "Rakesh";
-const marks = 85;
+const marks = 0;
+
+if (marks >= 90 && marks <= 100) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: A
+        Result: Pass`);
+} else if (marks >= 80 && marks <= 89) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: B
+        Result: Pass`);
+
+} else if (marks >= 70 && marks <= 79) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: C
+        Result: Pass`);
+
+} else if (marks >= 60 && marks <= 69) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: D
+        Result: Pass`);
+
+} else if (marks >= 40 && marks <= 59) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: E
+        Result: Pass`);
+
+} else if (marks <= 39 && marks > 0) {
+    console.log("========== STUDENT RESULT ==========")
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: F
+        Result: Fail`);
+} else {
+    console.log("Invalid marks:", marks)
+}
 
 // Add your validation and conditional logic below.
