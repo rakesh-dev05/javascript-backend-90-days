@@ -18,10 +18,24 @@
 // TODO: Implement the program yourself.
 // Suggested starting values:
 
+// Add your validation and conditional logic below.
+
+//test case
+// const marks = 0
+// const marks = -10;
+// const marks = 101;
+// const marks = NaN;
+// const marks = "85";
+
+
 const studentName = "Rakesh";
 const marks = 0;
 
-if (marks >= 90 && marks <= 100) {
+
+
+if (typeof marks !== "number" || !Number.isFinite(marks) || marks < 0 || marks > 100) {
+    console.log("Invalid marks:", marks); // else block updated here 
+} else if (marks >= 90 && marks <= 100) {
     console.log("========== STUDENT RESULT ==========")
     console.log(`
         Student Name: ${studentName}
@@ -60,15 +74,122 @@ if (marks >= 90 && marks <= 100) {
         Grade: E
         Result: Pass`);
 
-} else if (marks <= 39 && marks > 0) {
+} else if (marks >= 0 && marks <= 39) {
     console.log("========== STUDENT RESULT ==========")
     console.log(`
         Student Name: ${studentName}
         Marks: ${marks}
         Grade: F
         Result: Fail`);
+}
+// else { // old else part 
+//  console.log("Invalid marks:", marks)
+// }  
+
+
+
+//Another version  // variable define above is same 
+// Step 1: Validate marks 
+if (
+    typeof marks !== "number" ||
+    !Number.isFinite(marks) ||
+    marks < 0 ||
+    marks > 100
+) {
+    console.log("Invalid marks:", marks);
 } else {
-    console.log("Invalid marks:", marks)
+
+    // Step 2: Calculate grade
+    let grade;
+    let result;
+
+    if (marks >= 90) {
+        grade = "A";
+        result = "Pass";
+    } else if (marks >= 80) {
+        grade = "B";
+        result = "Pass";
+    } else if (marks >= 70) {
+        grade = "C";
+        result = "Pass";
+    } else if (marks >= 60) {
+        grade = "D";
+        result = "Pass";
+    } else if (marks >= 40) {
+        grade = "E";
+        result = "Pass";
+    } else {
+        grade = "F";
+        result = "Fail";
+    }
+
+    // Step 3: Display result
+    console.log("========== STUDENT RESULT ==========");
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: ${grade}
+        Result: ${result}
+    `);
 }
 
-// Add your validation and conditional logic below.
+
+//Another version 3
+// Step 1: Validate marks
+
+
+const studentName = "Rakesh";
+const marks = 0;
+
+let result;
+let grade;
+
+// Step 1: Validate marks
+if (
+    typeof marks !== "number" ||
+    !Number.isFinite(marks) ||
+    marks < 0 ||
+    marks > 100
+) {
+    console.log("Invalid marks:", marks);
+} else {
+
+    // Step 2: Calculate grade
+    if (marks >= 90) {
+        grade = "A";
+        result = "Pass";
+
+    } else if (marks >= 80) {
+        grade = "B";
+        result = "Pass";
+
+    } else if (marks >= 70) {
+        grade = "C";
+        result = "Pass";
+
+    } else if (marks >= 60) {
+        grade = "D";
+        result = "Pass";
+
+    } else if (marks >= 40) {
+        grade = "E";
+        result = "Pass";
+
+    } else {
+        grade = "F";
+        result = "Fail";
+    }
+
+    // Step 3: Display result
+    console.log("========== STUDENT RESULT ==========");
+    console.log(`
+        Student Name: ${studentName}
+        Marks: ${marks}
+        Grade: ${grade}
+        Result: ${result}
+    `);
+}
+
+
+
+
