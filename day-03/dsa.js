@@ -21,13 +21,51 @@
 //
 // TODO: Write your solution in a function and test all four examples.
 
-const leapYear = 2000;
+const leapYear = 1990;
 
-if (leapYear % 400 === 0 && leapYear % 4 === 0) {
+if (leapYear % 400 === 0) {
+    console.log(leapYear, "-> Leap year");
+} else if (leapYear % 100 === 0) {
+    console.log(leapYear, "-> Not a Leap year");
+} else if (leapYear % 4 === 0) {
     console.log(leapYear, "-> Leap year");
 } else {
     console.log(leapYear, "-> Not a Leap year");
+
 }
+
+
+function checkLeapYear(year) {
+    // Put your existing if/else logic here
+    if (year % 400 === 0) {
+        console.log(year, "-> Leap year");
+    } else if (year % 100 === 0) {
+        console.log(year, "-> Not a Leap year");
+    } else if (year % 4 === 0) {
+        console.log(year, "-> Leap year");
+    } else {
+        console.log(year, "-> Not a Leap year");
+
+    }
+}
+
+// Test all four years
+checkLeapYear(2000);
+checkLeapYear(1900);
+checkLeapYear(2024);
+checkLeapYear(2023);
+
+
+if (year % 400 === 0) {
+    // Leap year
+} else if (year % 100 === 0) {
+    // Not a leap year
+} else if (year % 4 === 0) {
+    // Leap year
+} else {
+    // Not a leap year
+}
+
 
 // Problem 2 – Divisible by Both 5 and 11
 //
